@@ -1,0 +1,6 @@
+# Hotkey that converts the selection, in the "modifier+key" notation.
+# Modifiers: ctrl, alt (option), cmd, shift. Default: ctrl+alt+backslash
+hotkey = ctrl+alt+backslash
+
+# Put the previous clipboard text back after the conversion (true/false).
+restore_clipboard = true
